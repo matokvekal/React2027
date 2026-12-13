@@ -1,0 +1,34 @@
+.RaceCondition__buttons {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.RaceCondition__active {
+  background: #2f6fde;
+  color: #ffffff;
+}
+
+.RaceCondition__card {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  max-width: 380px;
+  border: 2px solid;
+}
+
+.RaceCondition__card--ok {
+  border-color: #43a047;
+  background: #f1faf3;
+}
+
+.RaceCondition__card--bad {
+  border-color: #e53935;
+  background: #fdeceb;
+}
+
+.RaceCondition__warning {
+  color: #b3261e;
+  font-weight: bold;
+  margin-top: 6px;
+}

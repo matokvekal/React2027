@@ -1,0 +1,18 @@
+.InfiniteLoop__toggle {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.InfiniteLoop__idle {
+  color: #888888;
+  margin: 0;
+}
+
+.InfiniteLoop__stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

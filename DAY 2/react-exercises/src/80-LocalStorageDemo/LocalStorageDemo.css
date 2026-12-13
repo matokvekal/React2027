@@ -1,0 +1,20 @@
+.LocalStorageDemo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 360px;
+}
+
+.LocalStorageDemo--dark {
+  background: #1f2328;
+  color: #f0f0f0;
+}
+
+.LocalStorageDemo__tools {
+  display: flex;
+  gap: 6px;
+  font-size: 12px;
+}

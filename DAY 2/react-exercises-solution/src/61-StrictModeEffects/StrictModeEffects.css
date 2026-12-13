@@ -1,0 +1,21 @@
+.StrictModeEffects__controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.StrictModeEffects__server {
+  margin-top: 8px;
+  background: #22313f;
+  color: #d7e6f5;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  max-width: 460px;
+}
+
+.StrictModeEffects__server ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-family: ui-monospace, Consolas, monospace;
+}

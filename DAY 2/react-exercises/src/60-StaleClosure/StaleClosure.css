@@ -1,0 +1,8 @@
+.StaleClosure p {
+  margin: 4px 0;
+}
+
+.StaleClosure textarea {
+  width: 100%;
+  max-width: 360px;
+}

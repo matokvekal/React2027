@@ -1,0 +1,26 @@
+.ThrottleMouse__area {
+  position: relative;
+  height: 160px;
+  max-width: 480px;
+  background: #eef1f4;
+  border-radius: 8px;
+  cursor: crosshair;
+  overflow: hidden;
+}
+
+.ThrottleMouse__dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: #2f6fde;
+  pointer-events: none;
+}
+
+.ThrottleMouse__stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 6px;
+  font-size: 14px;
+}

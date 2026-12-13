@@ -1,0 +1,21 @@
+.EffectDependencies__controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.EffectDependencies__server {
+  background: #22313f;
+  color: #d7e6f5;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  max-width: 460px;
+}
+
+.EffectDependencies__server ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-family: ui-monospace, Consolas, monospace;
+}

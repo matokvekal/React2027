@@ -1,0 +1,24 @@
+.RefDom {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 360px;
+}
+
+.RefDom__row {
+  display: flex;
+  gap: 6px;
+}
+
+.RefDom__messages {
+  height: 110px;
+  overflow-y: auto;
+  border: 1px solid #d9dee3;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.RefDom__message {
+  padding: 4px 0;
+  border-bottom: 1px dashed #eeeeee;
+}

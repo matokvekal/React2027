@@ -1,0 +1,39 @@
+.KeyedInputs {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.KeyedInputs h4 {
+  margin: 0 0 8px;
+}
+
+.KeyedInputs ul {
+  list-style: none;
+  padding: 0;
+}
+
+.KeyedInputs li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 3px 0;
+  min-width: 260px;
+}
+
+.KeyedInputs__contacts {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.KeyedInputs__active {
+  background: #2f6fde;
+  color: #ffffff;
+}
+
+.KeyedInputs__editor {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

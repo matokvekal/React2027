@@ -1,0 +1,14 @@
+.MenuItem a {
+  display: block;
+  padding: 8px 18px;
+  border: 2px solid;
+  border-radius: 999px;
+  background: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s;
+}
+
+.MenuItem a:hover {
+  transform: translateY(-2px);
+}

@@ -1,0 +1,32 @@
+.StyledBoxes {
+  display: grid;
+  gap: 12px;
+  max-width: 360px;
+}
+
+.StyledBoxes__highlight {
+  border: 2px solid #4a84ba;
+  padding: 10px;
+  font-weight: bold;
+  color: #2a5d8f;
+}
+
+.StyledBoxes__track {
+  height: 24px;
+  background: #eeeeee;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.StyledBoxes__bar {
+  height: 100%;
+  width: 0;
+  min-width: 40px;
+  background: #4caf50;
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: right;
+  padding-right: 8px;
+  white-space: nowrap;
+}

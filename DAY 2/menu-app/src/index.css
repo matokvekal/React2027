@@ -1,0 +1,49 @@
+:root {
+  font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+  background: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.App {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.App__title {
+  margin: 0 0 24px;
+  font-size: 38px;
+}
+
+.App__title span {
+  font-size: 16px;
+  padding: 4px 12px;
+  margin-left: 8px;
+  vertical-align: middle;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.demo {
+  margin-bottom: 20px;
+  padding: 22px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+}
+
+.demo h2 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  color: #64748b;
+}

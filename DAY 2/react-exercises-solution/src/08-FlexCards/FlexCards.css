@@ -1,0 +1,35 @@
+.FlexCards__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.FlexCards__card {
+  border: 1px solid #d9dee3;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #fbfcfd;
+  flex: 1 1 160px;
+  display: flex;
+  flex-direction: column;
+}
+
+.FlexCards__card h4,
+.FlexCards__card p {
+  margin: 4px 0;
+}
+
+.FlexCards__card p {
+  font-size: 13px;
+  color: #555555;
+}
+
+.FlexCards__footer {
+  padding-top: 8px;
+  margin-top: auto;
+}
+
+.FlexCards__footer button {
+  width: 100%;
+}

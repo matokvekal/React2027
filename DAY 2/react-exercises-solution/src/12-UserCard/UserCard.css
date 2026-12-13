@@ -1,0 +1,36 @@
+.UserCard__list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.UserCard {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  min-width: 180px;
+}
+
+.UserCard__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #dddddd;
+  color: #ffffff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.UserCard__name {
+  font-weight: 600;
+}
+
+.UserCard__role {
+  font-size: 13px;
+  color: #777777;
+}

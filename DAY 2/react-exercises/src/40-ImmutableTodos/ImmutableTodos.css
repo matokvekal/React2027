@@ -1,0 +1,21 @@
+.ImmutableTodos ul {
+  list-style: none;
+  padding: 0;
+  max-width: 320px;
+}
+
+.ImmutableTodos li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.ImmutableTodos li span {
+  cursor: pointer;
+}
+
+.ImmutableTodos__done {
+  text-decoration: line-through;
+  color: #999999;
+}

@@ -1,0 +1,12 @@
+/* CSS Module: class names are scoped to the component that imports this file. */
+.box {
+  border: 2px solid #e53935;
+  padding: 8px 12px;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.title {
+  margin: 0;
+  color: #e53935;
+}

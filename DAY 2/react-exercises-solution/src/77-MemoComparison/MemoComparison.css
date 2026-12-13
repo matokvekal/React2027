@@ -1,0 +1,55 @@
+.MemoComparison__panels {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.MemoComparison__panel {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid #d9dee3;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.MemoComparison__panel h4 {
+  margin: 0;
+}
+
+.MemoComparison__panel ul {
+  height: 140px;
+  overflow-y: auto;
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+}
+
+.MemoComparison__panel li {
+  cursor: pointer;
+}
+
+.MemoComparison__selected {
+  background: #ffe9a8;
+}
+
+.MemoComparison__stats {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.MemoComparison__stats table {
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.MemoComparison__stats th,
+.MemoComparison__stats td {
+  padding: 2px 10px;
+  border-bottom: 1px solid #eeeeee;
+  text-align: right;
+}

@@ -1,0 +1,32 @@
+.Counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.Counter button {
+  min-width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 12px;
+  background: #6366f1;
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.Counter .Counter__reset {
+  font-size: 14px;
+  padding: 0 14px;
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.Counter__value {
+  min-width: 70px;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}

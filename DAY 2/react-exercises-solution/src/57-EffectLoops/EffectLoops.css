@@ -1,0 +1,21 @@
+.EffectLoops__toggle {
+  display: inline-flex;
+  gap: 6px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.EffectLoops__idle {
+  color: #888888;
+  margin: 0;
+}
+
+.EffectLoops__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.EffectLoops__panel ul {
+  margin: 0;
+}

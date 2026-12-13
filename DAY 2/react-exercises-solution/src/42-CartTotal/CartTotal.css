@@ -1,0 +1,28 @@
+.CartTotal__catalog {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.CartTotal ul {
+  list-style: none;
+  padding: 0;
+  max-width: 380px;
+}
+
+.CartTotal li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.CartTotal li input {
+  width: 56px;
+  margin-left: auto;
+}
+
+.CartTotal__summary {
+  font-weight: bold;
+  font-size: 16px;
+}

@@ -1,0 +1,12 @@
+.MemoChild {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.MemoChild__table {
+  margin: 0;
+  columns: 3;
+  min-width: 360px;
+}

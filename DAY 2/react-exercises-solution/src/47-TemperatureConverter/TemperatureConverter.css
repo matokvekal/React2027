@@ -1,0 +1,21 @@
+.TemperatureConverter {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 360px;
+}
+
+.TemperatureConverter__field {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.TemperatureConverter__field input {
+  width: 100px;
+}
+
+.TemperatureConverter__verdict {
+  margin: 0;
+  font-weight: bold;
+}

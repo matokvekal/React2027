@@ -1,0 +1,15 @@
+.Clock {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.Clock__time {
+  font-size: 48px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+}
+
+.Clock__date {
+  color: #64748b;
+}

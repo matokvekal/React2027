@@ -1,0 +1,15 @@
+.DebounceEffect input {
+  width: 280px;
+  font-size: 15px;
+  padding: 4px 6px;
+}
+
+.DebounceEffect__info {
+  display: flex;
+  gap: 20px;
+  margin-top: 6px;
+}
+
+.DebounceEffect ul {
+  margin: 6px 0 0;
+}

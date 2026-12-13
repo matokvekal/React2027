@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Leanne Graham", "username": "leanne", "email": "leanne@example.com", "city": "Tel Aviv", "company": "Romaguera Labs", "role": "Frontend Developer", "phone": "050-123-4501", "bio": "Loves component libraries and accessible design." },
+  { "id": 2, "name": "Ervin Howell", "username": "ervin", "email": "ervin@example.com", "city": "Haifa", "company": "Deckow Systems", "role": "Backend Developer", "phone": "050-123-4502", "bio": "Writes APIs, reads RFCs for fun." },
+  { "id": 3, "name": "Clementine Bauch", "username": "clementine", "email": "clementine@example.com", "city": "Jerusalem", "company": "Keebler Tech", "role": "UX Designer", "phone": "050-123-4503", "bio": "Prototypes everything before it gets built." },
+  { "id": 4, "name": "Patricia Lebsack", "username": "patricia", "email": "patricia@example.com", "city": "Beer Sheva", "company": "Robel Corp", "role": "QA Engineer", "phone": "050-123-4504", "bio": "Finds the bug you were sure did not exist." },
+  { "id": 5, "name": "Chelsey Dietrich", "username": "chelsey", "email": "chelsey@example.com", "city": "Eilat", "company": "Keebler Tech", "role": "Product Manager", "phone": "050-123-4505", "bio": "Turns customer stories into roadmaps." },
+  { "id": 6, "name": "Dennis Schulist", "username": "dennis", "email": "dennis@example.com", "city": "Netanya", "company": "Considine Group", "role": "DevOps Engineer", "phone": "050-123-4506", "bio": "Automates the boring parts." },
+  { "id": 7, "name": "Kurtis Weissnat", "username": "kurtis", "email": "kurtis@example.com", "city": "Ashdod", "company": "Johns Group", "role": "Full-Stack Developer", "phone": "050-123-4507", "bio": "Ships features end to end." },
+  { "id": 8, "name": "Nicholas Runolfsdottir", "username": "nicholas", "email": "nicholas@example.com", "city": "Herzliya", "company": "Abernathy Group", "role": "Data Engineer", "phone": "050-123-4508", "bio": "Pipelines, dashboards and coffee." },
+  { "id": 9, "name": "Glenna Reichert", "username": "glenna", "email": "glenna@example.com", "city": "Rehovot", "company": "Yost and Sons", "role": "Mobile Developer", "phone": "050-123-4509", "bio": "Cares about every millisecond of startup time." },
+  { "id": 10, "name": "Clementina DuBuque", "username": "clementina", "email": "clementina@example.com", "city": "Holon", "company": "Hoeger LLC", "role": "Tech Lead", "phone": "050-123-4510", "bio": "Mentors, reviews and unblocks." }
+]

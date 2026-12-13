@@ -1,0 +1,12 @@
+.EventHandling ul {
+  padding-left: 18px;
+}
+
+.EventHandling li {
+  margin: 4px 0;
+}
+
+.EventHandling form {
+  display: flex;
+  gap: 8px;
+}

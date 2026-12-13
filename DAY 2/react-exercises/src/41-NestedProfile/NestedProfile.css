@@ -1,0 +1,21 @@
+.NestedProfile {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.NestedProfile__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.NestedProfile pre {
+  margin: 0;
+  background: #22313f;
+  color: #a5e1ff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+}

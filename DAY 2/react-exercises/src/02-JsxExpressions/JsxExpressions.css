@@ -1,0 +1,10 @@
+.JsxExpressions__card {
+  max-width: 360px;
+  padding: 12px 16px;
+  border-left: 4px solid #4a84ba;
+  background: #f4f8fc;
+}
+
+.JsxExpressions__card p {
+  margin: 4px 0;
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "UltraBook 13",
+    "category": "Laptops",
+    "price": 1299,
+    "inStock": true,
+    "rating": 3.7
+  },
+  {
+    "id": 2,
+    "name": "ProBook 15",
+    "category": "Laptops",
+    "price": 1899,
+    "inStock": true,
+    "rating": 4.4
+  },
+  {
+    "id": 3,
+    "name": "Gaming Laptop X",
+    "category": "Laptops",
+    "price": 2499,
+    "inStock": false,
+    "rating": 3.1
+  },
+  {
+    "id": 4,
+    "name": "Student Notebook",
+    "category": "Laptops",
+    "price": 649,
+    "inStock": true,
+    "rating": 3.8
+  },
+  {
+    "id": 5,
+    "name": "Workstation 17",
+    "category": "Laptops",
+    "price": 3199,
+    "inStock": true,
+    "rating": 4.5
+  },
+  {
+    "id": 6,
+    "name": "Pixel Pro",
+    "category": "Phones",
+    "price": 999,
+    "inStock": false,
+    "rating": 3.2
+  },
+  {
+    "id": 7,
+    "name": "Galaxy Mini",
+    "category": "Phones",
+    "price": 499,
+    "inStock": true,
+    "rating": 3.9
+  },
+  {
+    "id": 8,
+    "name": "Budget Phone",
+    "category": "Phones",
+    "price": 199,
+    "inStock": true,
+    "rating": 4.6
+  },
+  {
+    "id": 9,
+    "name": "Phone Max",
+    "category": "Phones",
+    "price": 1199,
+    "inStock": false,
+    "rating": 3.3
+  },
+  {
+    "id": 10,
+    "name": "Foldable Z",
+    "category": "Phones",
+    "price": 1599,
+    "inStock": true,
+    "rating": 4
+  },
+  {
+    "id": 11,
+    "name": "Noise-Cancel Headphones",
+    "category": "Audio",
+    "price": 349,
+    "inStock": true,
+    "rating": 4.7
+  },
+  {
+    "id": 12,
+    "name": "Wireless Earbuds",
+    "category": "Audio",
+    "price": 129,
+    "inStock": false,
+    "rating": 3.4
+  },
+  {
+    "id": 13,
+    "name": "Studio Monitor",
+    "category": "Audio",
+    "price": 599,
+    "inStock": true,
+    "rating": 4.1
+  },
+  {
+    "id": 14,
+    "name": "Bluetooth Speaker",
+    "category": "Audio",
+    "price": 89,
+    "inStock": true,
+    "rating": 4.8
+  },
+  {
+    "id": 15,
+    "name": "USB Microphone",
+    "category": "Audio",
+    "price": 79,
+    "inStock": false,
+    "rating": 3.5
+  },
+  {
+    "id": 16,
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "price": 149,
+    "inStock": true,
+    "rating": 4.2
+  },
+  {
+    "id": 17,
+    "name": "Wireless Mouse",
+    "category": "Accessories",
+    "price": 59,
+    "inStock": true,
+    "rating": 4.9
+  },
+  {
+    "id": 18,
+    "name": "USB-C Hub",
+    "category": "Accessories",
+    "price": 69,
+    "inStock": false,
+    "rating": 3.6
+  },
+  {
+    "id": 19,
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 45,
+    "inStock": true,
+    "rating": 4.3
+  },
+  {
+    "id": 20,
+    "name": "Webcam HD",
+    "category": "Accessories",
+    "price": 89,
+    "inStock": true,
+    "rating": 3
+  },
+  {
+    "id": 21,
+    "name": "4K Monitor 27",
+    "category": "Monitors",
+    "price": 499,
+    "inStock": false,
+    "rating": 3.7
+  },
+  {
+    "id": 22,
+    "name": "Curved Monitor 34",
+    "category": "Monitors",
+    "price": 999,
+    "inStock": true,
+    "rating": 4.4
+  },
+  {
+    "id": 23,
+    "name": "Portable Monitor",
+    "category": "Monitors",
+    "price": 229,
+    "inStock": true,
+    "rating": 3.1
+  },
+  {
+    "id": 24,
+    "name": "Office Monitor 24",
+    "category": "Monitors",
+    "price": 189,
+    "inStock": false,
+    "rating": 3.8
+  },
+  {
+    "id": 25,
+    "name": "Gaming Monitor 165Hz",
+    "category": "Monitors",
+    "price": 699,
+    "inStock": true,
+    "rating": 4.5
+  }
+]

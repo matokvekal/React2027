@@ -1,0 +1,41 @@
+.FlexNavbar {
+  max-width: 560px;
+}
+
+.FlexNavbar__bar {
+  padding: 10px 16px;
+  background: #22313f;
+  color: #ffffff;
+  border-radius: 6px 6px 0 0;
+  /* TODO 07-FlexNavbar: logo left, links right, vertically centered */
+}
+
+.FlexNavbar__logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.FlexNavbar__links {
+  margin: 0;
+  /* TODO 07-FlexNavbar: one row, 16px gap, no bullets, no padding */
+}
+
+.FlexNavbar__links li {
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.FlexNavbar__hero {
+  height: 160px;
+  background: #e9edf1;
+  border-radius: 0 0 6px 6px;
+  /* TODO 07-FlexNavbar: center .FlexNavbar__card horizontally AND vertically */
+}
+
+.FlexNavbar__card {
+  background: #ffffff;
+  padding: 16px 24px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  width: fit-content;
+}

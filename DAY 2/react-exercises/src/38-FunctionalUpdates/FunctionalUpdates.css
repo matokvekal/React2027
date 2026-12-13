@@ -1,0 +1,12 @@
+.FunctionalUpdates {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.FunctionalUpdates__value {
+  min-width: 56px;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+}

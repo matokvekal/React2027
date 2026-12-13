@@ -1,0 +1,23 @@
+.AbortFetch__controls {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.AbortFetch__active {
+  background: #2f6fde;
+  color: #ffffff;
+}
+
+.AbortFetch__panel {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: 1px solid #d9dee3;
+  border-radius: 6px;
+  max-width: 340px;
+}
+
+.AbortFetch__error {
+  color: #a1281f;
+  background: #fde7e5;
+}

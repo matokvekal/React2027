@@ -1,0 +1,27 @@
+.ProductList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 420px;
+}
+
+.ProductList li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.ProductList__badge {
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #e7f0ff;
+  color: #1d4fa8;
+}
+
+.ProductList__price {
+  margin-left: auto;
+  font-weight: 600;
+}

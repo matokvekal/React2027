@@ -1,0 +1,10 @@
+.DebounceHookDemo {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.DebounceHookDemo input[type='text'],
+.DebounceHookDemo input:not([type]) {
+  width: 220px;
+}

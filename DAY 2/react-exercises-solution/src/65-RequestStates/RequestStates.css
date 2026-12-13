@@ -1,0 +1,33 @@
+.RequestStates__controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.RequestStates__result {
+  margin-top: 10px;
+  min-height: 60px;
+  max-height: 220px;
+  overflow-y: auto;
+  border: 1px solid #e3e6ea;
+  border-radius: 6px;
+  padding: 6px 12px;
+}
+
+.RequestStates__result ul {
+  margin: 0;
+  columns: 2;
+}
+
+.RequestStates__muted {
+  color: #777777;
+}
+
+.RequestStates__error {
+  color: #a1281f;
+  background: #fde7e5;
+  padding: 8px;
+  border-radius: 4px;
+  margin: 6px 0;
+}

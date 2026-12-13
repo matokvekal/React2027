@@ -1,0 +1,13 @@
+.StateBatching {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.StateBatching__values {
+  width: 100%;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 18px;
+  margin-bottom: 6px;
+}

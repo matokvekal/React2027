@@ -1,0 +1,18 @@
+.ColorButtons button {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 5px;
+
+}
+
+.ColorButtons .buttons {
+    text-align: center;
+}
+
+.ColorButtons .text {
+    width: 40px;
+    height: 40px;
+    margin: 15px auto;
+    font-weight: bold;
+    font-size: 26px;
+}

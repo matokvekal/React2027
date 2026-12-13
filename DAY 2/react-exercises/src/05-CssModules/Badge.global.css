@@ -1,0 +1,12 @@
+/* Plain (global) CSS: these class names apply to the WHOLE page. */
+.cm-box {
+  border: 2px solid #8e24aa;
+  padding: 8px 12px;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.cm-title {
+  margin: 0;
+  color: #8e24aa;
+}

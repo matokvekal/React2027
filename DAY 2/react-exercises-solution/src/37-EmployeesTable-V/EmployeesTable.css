@@ -1,0 +1,31 @@
+.EmployeesTable table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.EmployeesTable th,
+.EmployeesTable td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.EmployeesTable th {
+  cursor: pointer;
+  text-transform: capitalize;
+  user-select: none;
+}
+
+.EmployeesTable th.sorted {
+  color: #0284c7;
+}
+
+.EmployeesTable tbody tr:hover {
+  background: #f0f9ff;
+}
+
+.EmployeesTable td button {
+  padding: 3px 10px;
+  font-size: 12px;
+}

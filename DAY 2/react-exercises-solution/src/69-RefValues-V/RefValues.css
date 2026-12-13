@@ -1,0 +1,21 @@
+.RefValues {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.RefValues__box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+  padding: 10px 14px;
+  border: 1px solid #d9dee3;
+  border-radius: 6px;
+  min-width: 200px;
+}
+
+.RefValues__time {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 24px;
+}

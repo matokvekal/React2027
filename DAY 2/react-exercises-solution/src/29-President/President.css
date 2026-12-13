@@ -1,0 +1,22 @@
+.President {
+  text-align: center;
+}
+
+.President p {
+  margin-top: 0;
+}
+
+.President .president-list img {
+  width: 60px;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.President .president-list img {
+  cursor: pointer;
+  border: 3px solid transparent;
+}
+
+.President .president-list img.president-list__selected {
+  border-color: #4a84ba;
+}

@@ -1,0 +1,75 @@
+.app {
+  max-width: 440px;
+  border: 1px solid #d9dee3;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.form {
+  display: flex;
+  gap: 6px;
+}
+
+.form input {
+  flex: 1;
+  font-size: 15px;
+  padding: 4px 6px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.item span {
+  flex: 1;
+  cursor: text;
+}
+
+.edit {
+  flex: 1;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #9aa0a6;
+}
+
+.delete {
+  border: none;
+  background: none;
+  color: #c0392b;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.filters div {
+  display: flex;
+  gap: 4px;
+}
+
+.activeFilter {
+  background: #2f6fde;
+  color: #ffffff;
+}
+
+.empty {
+  color: #888888;
+  margin: 10px 0;
+}

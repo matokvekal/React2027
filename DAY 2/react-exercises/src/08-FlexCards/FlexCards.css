@@ -1,0 +1,31 @@
+.FlexCards__row {
+  /* TODO 08-FlexCards: wrapping flex container with a 12px gap */
+}
+
+.FlexCards__card {
+  border: 1px solid #d9dee3;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #fbfcfd;
+  /* TODO 08-FlexCards: flex: 1 1 160px, and make the box a column flex container */
+}
+
+.FlexCards__card h4,
+.FlexCards__card p {
+  margin: 4px 0;
+}
+
+.FlexCards__card p {
+  font-size: 13px;
+  color: #555555;
+}
+
+.FlexCards__footer {
+  padding-top: 8px;
+  /* TODO 08-FlexCards: push the footer to the bottom of the box */
+}
+
+.FlexCards__footer button {
+  width: 100%;
+}

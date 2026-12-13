@@ -1,0 +1,29 @@
+.TodoSplit {
+  max-width: 340px;
+}
+
+.TodoSplit form {
+  display: flex;
+  gap: 6px;
+}
+
+.TodoSplit ul {
+  list-style: none;
+  padding: 0;
+}
+
+.TodoSplit li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.TodoSplit li span {
+  cursor: pointer;
+}
+
+.TodoSplit__done {
+  text-decoration: line-through;
+  color: #999999;
+}

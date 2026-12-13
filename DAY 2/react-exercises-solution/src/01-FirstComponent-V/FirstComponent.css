@@ -1,0 +1,17 @@
+.FirstComponent__box {
+  border: 2px solid #4a84ba;
+  border-radius: 6px;
+  padding: 12px 16px;
+  max-width: 320px;
+}
+
+.FirstComponent__greeting {
+  margin: 6px 0;
+  color: #2a5d8f;
+}
+
+.FirstComponent__placeholder {
+  margin: 0;
+  color: #999999;
+  font-style: italic;
+}

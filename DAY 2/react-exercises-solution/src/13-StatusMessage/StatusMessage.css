@@ -1,0 +1,30 @@
+.StatusMessage__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.StatusMessage__grid > * {
+  margin: 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.StatusMessage__loading {
+  color: #777777;
+  font-style: italic;
+}
+
+.StatusMessage__error {
+  color: #b3261e;
+  background: #fde7e5;
+}
+
+.StatusMessage__success {
+  background: #eef8f1;
+}
+
+.StatusMessage__success p {
+  margin: 2px 0;
+}

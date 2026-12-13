@@ -1,0 +1,42 @@
+.TaskBoard__form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.TaskBoard__columns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.TaskBoard__column {
+  flex: 1 1 180px;
+  background: #f1f3f5;
+  border-radius: 8px;
+  padding: 8px;
+  min-height: 120px;
+}
+
+.TaskBoard__column h4 {
+  margin: 0 0 8px;
+}
+
+.TaskBoard__task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.TaskBoard__actions {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}

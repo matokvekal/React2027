@@ -1,0 +1,14 @@
+.InStockProducts {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.InStockProducts h4 {
+  margin: 0 0 6px;
+}
+
+.InStockProducts ol {
+  margin: 0;
+  padding-left: 20px;
+}

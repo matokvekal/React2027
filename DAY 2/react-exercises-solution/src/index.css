@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #e2e8f0;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(56, 189, 248, 0.18), transparent 60%),
+    radial-gradient(1000px 600px at 100% 0%, rgba(192, 132, 252, 0.14), transparent 60%),
+    #020617;
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.exercise__body code {
+  background: #f1f5f9;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.92em;
+}
+
+/* Nicer default buttons and inputs inside the boxes.
+   :where() has zero specificity, so any style written in an exercise's own CSS still wins. */
+:where(.exercise__body) button {
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 16px;
+  margin: 3px;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3);
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+:where(.exercise__body) button:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.45);
+}
+
+:where(.exercise__body) button:active {
+  transform: scale(0.96);
+}
+
+:where(.exercise__body) button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+:where(.exercise__body) input:not([type='checkbox']):not([type='radio']):not([type='range']),
+:where(.exercise__body) select,
+:where(.exercise__body) textarea {
+  font: inherit;
+  font-size: 14px;
+  padding: 7px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+:where(.exercise__body) input:focus,
+:where(.exercise__body) select:focus,
+:where(.exercise__body) textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}

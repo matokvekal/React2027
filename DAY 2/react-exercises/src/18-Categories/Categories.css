@@ -1,0 +1,10 @@
+.Categories {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+
+.Categories ul {
+  padding-left: 20px;
+  color: #555555;
+}

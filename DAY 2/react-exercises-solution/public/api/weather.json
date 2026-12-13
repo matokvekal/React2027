@@ -1,0 +1,9 @@
+[
+  { "day": "Sunday", "temperature": 27 },
+  { "day": "Monday", "temperature": 31 },
+  { "day": "Tuesday", "temperature": 24 },
+  { "day": "Wednesday", "temperature": 35 },
+  { "day": "Thursday", "temperature": 19 },
+  { "day": "Friday", "temperature": 22 },
+  { "day": "Saturday", "temperature": 29 }
+]

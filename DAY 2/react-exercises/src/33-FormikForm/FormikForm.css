@@ -1,0 +1,16 @@
+.FormikForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.FormikForm__error {
+  color: #dc2626;
+  font-weight: normal;
+}
+
+.FormikForm__ok {
+  color: #16a34a;
+}

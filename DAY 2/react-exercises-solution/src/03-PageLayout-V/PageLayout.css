@@ -1,0 +1,35 @@
+.PageLayout {
+  max-width: 360px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.PageLayout__header {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #2a5d8f;
+  color: #ffffff;
+}
+
+.PageLayout__main {
+  padding: 8px 12px;
+}
+
+.PageLayout__main table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.PageLayout__main td {
+  padding: 4px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.PageLayout__footer {
+  padding: 6px 12px;
+  font-size: 12px;
+  color: #777777;
+  background: #f5f5f5;
+}

@@ -1,0 +1,18 @@
+.UseMemoExpensive {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.UseMemoExpensive p {
+  margin: 0;
+}
+
+.UseMemoExpensive--dark {
+  background: #1f2328;
+  color: #f0f0f0;
+}

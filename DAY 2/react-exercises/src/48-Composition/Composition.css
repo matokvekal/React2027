@@ -1,0 +1,47 @@
+.Composition {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.Panel {
+  border: 1px solid #d9dee3;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.Panel__title {
+  margin: 0;
+  padding: 6px 10px;
+  background: #eef1f4;
+}
+
+.Panel__body {
+  padding: 8px 10px;
+}
+
+.Panel__body p,
+.Panel__body ul {
+  margin: 4px 0;
+}
+
+.Panel__footer {
+  padding: 6px 10px;
+  border-top: 1px solid #eeeeee;
+  text-align: right;
+  background: #fafafa;
+}
+
+.SplitLayout {
+  display: flex;
+  gap: 12px;
+}
+
+.SplitLayout__left {
+  flex: 0 0 35%;
+}
+
+.SplitLayout__right {
+  flex: 1;
+}

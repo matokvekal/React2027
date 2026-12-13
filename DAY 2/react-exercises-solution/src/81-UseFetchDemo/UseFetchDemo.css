@@ -1,0 +1,16 @@
+.UseFetchDemo__controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.UseFetchDemo__result {
+  margin-top: 8px;
+  min-height: 40px;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.UseFetchDemo__error {
+  color: #a1281f;
+}
